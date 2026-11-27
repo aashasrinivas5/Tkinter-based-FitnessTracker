@@ -5,10 +5,7 @@ import os
 from datetime import datetime, timedelta
 
 
-# ============================================================
-# FITNESS TRACKER
-# CodeAlpha Internship - Task 3
-# ============================================================
+
 
 DATA_FILE = "fitness_data.json"
 
