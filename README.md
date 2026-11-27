@@ -1,7 +1,7 @@
 Fitness Tracker
 
 
-This project was developed as part of my **CodeAlpha Internship**.
+This project was developed as part of my **Codec technologies Internship**.
 
 The Fitness Tracker is a desktop application built using **Python and Tkinter** that allows users to record their daily fitness activities and monitor their progress.
 
