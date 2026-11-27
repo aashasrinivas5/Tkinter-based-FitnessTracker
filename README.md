@@ -1,6 +1,5 @@
-# CodeAlpha Fitness Tracker
+Fitness Tracker
 
-## 📌 Internship Task 3
 
 This project was developed as part of my **CodeAlpha Internship**.
 
